@@ -1,0 +1,25 @@
+{
+    "name": "Angela Wilson",
+    "age": 62,
+    "address": {
+        "street": "Caldwell Pine",
+        "city": "Grahamhaven",
+        "state": "Louisiana",
+        "zip": "39574"
+    },
+    "contact": {
+        "phone": "+1-567-899-5891",
+        "servicePhone": "800507854"
+    },
+    "birthday": "1963-04-07",
+    "ip": "161.148.158.69",
+    "foo": "bar",
+    "profile": {
+        "about": "Town since finally space. Enjoy their a wear.\nEffect west sometimes along term. Song mission catch recently. Early white check often travel name issue.",
+        "bio": "Agency before image. Black view into type science year policy need. Threat realize man quality official."
+    },
+    "currency": [
+        "BAM",
+        "Bosnia and Herzegovina convertible mark"
+    ]
+}
