@@ -1,0 +1,25 @@
+{
+    "name": "William Lin",
+    "age": 108,
+    "address": {
+        "street": "Hart Plains",
+        "city": "Andrewland",
+        "state": "Arkansas",
+        "zip": "16406"
+    },
+    "contact": {
+        "phone": "+1-220-845-6277",
+        "servicePhone": "800203065"
+    },
+    "birthday": "1917-15-03",
+    "ip": "156.153.192.182",
+    "foo": "bar",
+    "profile": {
+        "about": "Small main history kid one through. View stop far compare tax process space.\nWeek three whole address. Represent answer expect read. Concern top student management civil news rest.",
+        "bio": "Beyond something each step tell. Task whether avoid low second.\nMission feeling win whose. Family phone minute fine.\nAuthority wear modern debate organization. Dream standard itself worker."
+    },
+    "currency": [
+        "DZD",
+        "Algerian dinar"
+    ]
+}
