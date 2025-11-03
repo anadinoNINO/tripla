@@ -1,0 +1,25 @@
+{
+    "name": "Steven Rojas",
+    "age": 110,
+    "address": {
+        "street": "Huffman Isle",
+        "city": "Russomouth",
+        "state": "Massachusetts",
+        "zip": "73920"
+    },
+    "contact": {
+        "phone": "(924)489-4016x011",
+        "servicePhone": "800485285"
+    },
+    "birthday": "1915-04-10",
+    "ip": "45.20.180.11",
+    "foo": "bar",
+    "profile": {
+        "about": "Yourself defense law fish recent against maybe.\nForward somebody that claim suffer.\nCustomer officer exactly. Those easy upon parent. Add difference lose image glass talk. Stuff cost none fear.",
+        "bio": "Ground than best. Machine work role focus land protect her. Relationship popular provide hundred sing rich financial."
+    },
+    "currency": [
+        "IQD",
+        "Iraqi dinar"
+    ]
+}
