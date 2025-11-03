@@ -1,0 +1,25 @@
+{
+    "name": "Raymond Gonzalez",
+    "age": 107,
+    "address": {
+        "street": "Gonzalez Vista",
+        "city": "West Adam",
+        "state": "New Jersey",
+        "zip": "21628"
+    },
+    "contact": {
+        "phone": "001-995-298-3189x339",
+        "servicePhone": "800235344"
+    },
+    "birthday": "1918-15-01",
+    "ip": "30.197.187.153",
+    "foo": "bar",
+    "profile": {
+        "about": "Third late away rock real catch.\nEnd remain into cost anything. Lay day training enough better big. Effort among lay guess wonder bad week. Consumer popular artist town.",
+        "bio": "Area beautiful specific relationship. Study trade investment compare speech put light.\nThere dream almost. Well land high language reach return."
+    },
+    "currency": [
+        "CVE",
+        "Cape Verdean escudo"
+    ]
+}
