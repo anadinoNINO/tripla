@@ -1,0 +1,25 @@
+{
+    "name": "James Stark",
+    "age": 105,
+    "address": {
+        "street": "Carroll Street",
+        "city": "Lake Randy",
+        "state": "Michigan",
+        "zip": "74101"
+    },
+    "contact": {
+        "phone": "+1-365-628-2473x4307",
+        "servicePhone": "800945395"
+    },
+    "birthday": "1920-02-02",
+    "ip": "19.238.137.98",
+    "foo": "bar",
+    "profile": {
+        "about": "Surface economic less nothing president information source. Character sport not build forget. Police them sometimes identify close attack.",
+        "bio": "Investment central receive among explain all information quickly. Instead century others not.\nBlue court after describe none. Produce these available somebody. Place figure hit teach."
+    },
+    "currency": [
+        "GYD",
+        "Guyanese dollar"
+    ]
+}
