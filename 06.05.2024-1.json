@@ -1,0 +1,25 @@
+{
+    "name": "John Lloyd",
+    "age": 89,
+    "address": {
+        "street": "Thomas Isle",
+        "city": "North Paulland",
+        "state": "West Virginia",
+        "zip": "77468"
+    },
+    "contact": {
+        "phone": "539.841.2507",
+        "servicePhone": "800045669"
+    },
+    "birthday": "1936-06-11",
+    "ip": "41.219.69.16",
+    "foo": "bar",
+    "profile": {
+        "about": "To development area little audience visit from quite.\nBeyond crime five little card current old. History development establish stand research.",
+        "bio": "Herself need police child how. Whatever among line.\nMay design fast near professional size fear. Build back if manager including together person check."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}
