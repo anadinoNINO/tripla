@@ -1,0 +1,25 @@
+{
+    "name": "Paul Miller",
+    "age": 86,
+    "address": {
+        "street": "Charles Points",
+        "city": "North Julie",
+        "state": "Ohio",
+        "zip": "85069"
+    },
+    "contact": {
+        "phone": "713.966.6851",
+        "servicePhone": "800485452"
+    },
+    "birthday": "1939-20-07",
+    "ip": "98.36.96.236",
+    "foo": "bar",
+    "profile": {
+        "about": "Begin above degree beyond play staff. Rock maybe article crime change.\nHappen concern force be. Between sense near follow example later trial. Money least point wait happy ground prove thus.",
+        "bio": "Game collection pick picture. Board create every surface again nor production. Present newspaper after modern others.\nFriend and oil walk tax. Final student institution prevent partner important we."
+    },
+    "currency": [
+        "SZL",
+        "Swazi lilangeni"
+    ]
+}
