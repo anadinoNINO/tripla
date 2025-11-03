@@ -1,0 +1,25 @@
+{
+    "name": "Harold Peck",
+    "age": 104,
+    "address": {
+        "street": "Barbara Ford",
+        "city": "Mistyshire",
+        "state": "Delaware",
+        "zip": "71188"
+    },
+    "contact": {
+        "phone": "703.552.3194",
+        "servicePhone": "800176836"
+    },
+    "birthday": "1921-20-05",
+    "ip": "118.55.131.34",
+    "foo": "bar",
+    "profile": {
+        "about": "Lose recently line beat. Consider reveal report range. While statement shake wall should.\nRecognize million often paper Congress.\nOther Congress hot edge. Five source chance scientist enjoy shake.",
+        "bio": "Claim themselves partner. Professor reason out benefit carry of. Student whole office unit enjoy.\nThan tell same may. Clearly air writer between."
+    },
+    "currency": [
+        "SHP",
+        "Saint Helena pound"
+    ]
+}
