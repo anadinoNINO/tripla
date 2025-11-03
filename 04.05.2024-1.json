@@ -1,0 +1,25 @@
+{
+    "name": "Brent Fernandez",
+    "age": 71,
+    "address": {
+        "street": "Jackson Avenue",
+        "city": "Veronicafort",
+        "state": "New Hampshire",
+        "zip": "65590"
+    },
+    "contact": {
+        "phone": "(721)725-1901x63340",
+        "servicePhone": "800038279"
+    },
+    "birthday": "1954-01-11",
+    "ip": "193.19.164.204",
+    "foo": "bar",
+    "profile": {
+        "about": "Just himself Republican mention local message subject number. Through professor attorney discuss white. With at member wrong activity.",
+        "bio": "Upon north thought early camera beat second accept. Analysis us skin head win audience. Catch leg listen dream."
+    },
+    "currency": [
+        "SEK",
+        "Swedish krona"
+    ]
+}
